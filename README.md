@@ -4,20 +4,6 @@ A declarative execution layer for financial coordination on Ethereum.
 
 -----
 
-## The Problem with DeFi Security
-
-Most DeFi vulnerabilities don’t originate in financial logic. They originate in the arbitrary computation surrounding it. When you implement a declarative pattern in a Turing-complete environment, you inherit the entire attack surface of that environment without needing any of its power.
-
-Reentrancy exploits, integer overflows, unbounded loop attacks — these aren’t failures of financial intent. They’re failures that emerge at the gap between financial intent and general-purpose execution.
-
-## The Boundary
-
-FVL draws a formal line.
-
-If a financial system’s state transitions are fully deterministic and expressible over known primitives — it belongs on FVL. If it requires arbitrary computation whose values cannot be known before execution — it belongs on Ethereum.
-
-This is the declarative/imperative boundary applied to financial systems. FVL doesn’t try to replace Ethereum. It defines the subset of financial coordination that should never have required Turing completeness.
-
 ## What This Looks Like
 
 ```yaml
