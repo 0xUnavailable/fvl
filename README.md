@@ -149,7 +149,7 @@ This is the system — not a configuration file passed to a smart contract. FVL 
 **Prerequisites:** Rust 1.75+, Foundry
 
 ```bash
-git clone https://github.com/fvl-lang/fvl.git
+git clone https://github.com/0xUnavailable/fvl.git
 cd fvl
 cargo build --release
 cargo test
@@ -177,20 +177,6 @@ cargo run --bin fvl
 
 -----
 
-## Contributing
-
-The most useful contributions at this stage are boundary challenges — financial systems that appear declarative but cannot be expressed with current primitives. These either surface missing primitives or sharpen the boundary definition.
-
-- **Design partners** — protocols willing to attempt real system deployment and report where primitives break down
-- **Template creators** — verified templates for common patterns
-- **Contributors** — primitives, tooling, documentation
-
-Primitive additions are held to a high standard. Every addition expands the attack surface.
-
-See [CONTRIBUTING](CONTRIBUTING.md) for guidelines.
-
------
-
 ## Documentation
 - [Whitepaper](docs/FVL_Whitepaper.pdf)
 - [Language Specification](docs/FVL_SPEC.md)
@@ -202,8 +188,7 @@ See [CONTRIBUTING](CONTRIBUTING.md) for guidelines.
 
 ## License
 
-GPL-3.0. [LICENSE](LICENSE)
+MIT.
 
 -----
 
-*Built on Ethereum Foundation, Optimism rollup architecture, and Foundry tooling.*
